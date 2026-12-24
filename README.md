@@ -1,6 +1,11 @@
 # Areum Park Design website
-Upload index.html, portfolio.html, about.html, style.css and the assets folder to the root of your repository. The site uses no JavaScript, external libraries, payment forms or tracking.
+Upload the extracted files and assets folder to the repository root. Preserve any existing CNAME file for your custom domain.
 
-Before publishing: confirm the assumed Big Cartel URL (https://areumparkdesign.bigcartel.com/) in index.html. The Eventbrite organizer link and Instagram handle are from previously supplied information. Portfolio galleries are placeholders until you supply photos. The provided logo is unchanged and says DESIGNS, while website text uses Design.
+## Adding studio notes
+Edit studio-notes.html. Copy the article element with class notes-entry and paste it above the existing article. Change the category/date, title and paragraphs. Commit changes to publish. The welcome entry is suggested copy; edit or remove it as desired.
 
-For a commercial site, connect the repository to a hosting service that permits commercial use (such as Cloudflare Pages). Select no framework and the repository root as the output directory. Enable HTTPS. No build step is necessary.
+No build step is needed. For commercial use, use hosting that permits your site’s purpose.
+
+Newsletter: the official Buttondown iframe for areumparkdesign is embedded on the homepage and in the popup on every page. Subscribers are managed by Buttondown. Test signup after publishing. Popup appears once per browser tab session after 10 seconds of visible page time. Preserve your existing CNAME file.
+
+Eventbrite: create repository secret EVENTBRITE_TOKEN; upload all files including scripts and .github/workflows/workshops.yml. In Settings > Pages choose GitHub Actions. Run Sync workshops and publish website from Actions. Scheduled runs every six hours. The sync only publishes listed live future events belonging to organizer 122088442348. If the account has no matching events, check the organizer ID and permissions. No token is included in public files. Keep existing custom domain settings unchanged.
