@@ -1,0 +1,31 @@
+name: Sync Eventbrite workshop data only
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: eventbrite-data-only
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Fetch public workshop details
+        env:
+          EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
+        run: python3 scripts/sync_events.py
+      - name: Commit only the workshop data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- events.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh public workshop listings' -- events.json
+          git pull --rebase origin main
+          git push origin HEAD:main
