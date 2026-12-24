@@ -97,3 +97,8 @@ body, h1, h2, h3, h4, h5, h6, .community-card h3, .sold-out-stamp, button, input
 body {font-weight:400;}
 h1,h2,h3,h4,h5,h6,.community-card h3 {font-weight:600;}
 .sold-out-stamp{font-weight:800;}
+
+/* homepage artist portrait */
+.closing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,60px)}
+.closing-copy{min-width:0}.closing-copy .closing-links{margin-top:20px}.closing-portrait{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center 20%;border-radius:18px 15px 19px 16px;}
+@media(max-width:650px){.closing{grid-template-columns:1fr;gap:24px}.closing-portrait{max-width:280px;justify-self:start}}
