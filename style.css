@@ -102,3 +102,9 @@ h1,h2,h3,h4,h5,h6,.community-card h3 {font-weight:600;}
 .closing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,60px)}
 .closing-copy{min-width:0}.closing-copy .closing-links{margin-top:20px}.closing-portrait{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center 20%;border-radius:18px 15px 19px 16px;}
 @media(max-width:650px){.closing{grid-template-columns:1fr;gap:24px}.closing-portrait{max-width:280px;justify-self:start}}
+
+/* homepage heading and portrait correction */
+.cards .tile h3 {font-family: "Outfit", "Segoe UI", sans-serif; font-weight:600; font-size:clamp(25px,2.4vw,32px); line-height:1.1; letter-spacing:-.65px;}
+section.closing {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,60px);}
+section.closing > img.closing-portrait {display:block;width:100%;max-width:280px;height:auto;max-height:330px;object-fit:contain;justify-self:end;border-radius:18px 15px 19px 16px;}
+@media(max-width:650px){section.closing{grid-template-columns:minmax(0,1fr);gap:24px;}section.closing > img.closing-portrait{justify-self:start;max-width:240px;max-height:285px;}}

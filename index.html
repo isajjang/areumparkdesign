@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Areum Park Design — handmade jewelry, art and creative workshops in Harlem, New York City." name="description"/><title>Areum Park Design | Handmade in Harlem</title><link href="assets/logo.webp" rel="icon"/><link href="style.css?v=outfit1" rel="stylesheet"/><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Areum Park Design — handmade jewelry, art and creative workshops in Harlem, New York City." name="description"/><title>Areum Park Design | Handmade in Harlem</title><link href="assets/logo.webp" rel="icon"/><link href="style.css?v=outfit2" rel="stylesheet"/><style>
 /* community layout: bounded poster, two balanced cards */
 .community-corner{margin:0 auto;padding:42px 0 36px;max-width:100%;min-width:0}
 .community-heading{margin:0 0 28px;text-align:center}
@@ -37,6 +37,12 @@ section.private-workshops{display:flex;align-items:center;justify-content:space-
 @media(max-width:1050px){.workshops-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.workshop-card .sold-out-stamp{top:90px;font-size:27px;}}
 @media(max-width:520px){.workshops-grid{grid-template-columns:minmax(0,1fr);}.workshop-card .sold-out-stamp{top:85px;}}
 
+
+/* homepage heading and portrait correction */
+.cards .tile h3 {font-family: "Outfit", "Segoe UI", sans-serif; font-weight:600; font-size:clamp(25px,2.4vw,32px); line-height:1.1; letter-spacing:-.65px;}
+section.closing {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,60px);}
+section.closing > img.closing-portrait {display:block;width:100%;max-width:280px;height:auto;max-height:330px;object-fit:contain;justify-self:end;border-radius:18px 15px 19px 16px;}
+@media(max-width:650px){section.closing{grid-template-columns:minmax(0,1fr);gap:24px;}section.closing > img.closing-portrait{justify-self:start;max-width:240px;max-height:285px;}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head>
 <body><header><a class="brand" href="index.html"><img alt="areum park design" src="assets/logo.webp"/></a><nav aria-label="Main navigation"><a aria-current="page" href="index.html">home</a><a href="portfolio.html">my portfolio</a><a href="about.html">meet the artist</a><a href="studio-notes.html">studio notes</a></nav></header>
 <main><section class="hero"><div class="hero-copy"><p class="eyebrow">independent art &amp; design · nyc</p><h1>little things.<br/>big personality<span class="dot">.</span></h1><p>whimsical handmade jewelry, playful art and creative experiences, made with love in nyc.</p></div></section>
