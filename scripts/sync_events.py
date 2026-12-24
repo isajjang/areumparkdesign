@@ -20,6 +20,6 @@ for org in pages('users/me/organizations/','organizations'):
         start=e.get('start') or {}; utc=start.get('utc'); url=e.get('url')
         if not utc or not url or datetime.datetime.fromisoformat(utc.replace('Z','+00:00'))<=now: continue
         a=e.get('ticket_availability') or {}; price=a.get('minimum_ticket_price') or {}; logo=e.get('logo') or {}
-        events[str(e['id'])]={'title':(e.get('name') or {}).get('text') or 'workshop','description':e.get('summary') or '', 'start':utc,'url':url,'image':logo.get('url'),'price': 'free' if a.get('is_free') else price.get('display'), 'sold_out':bool(a.get('is_sold_out'))}
+        events[str(e['id'])]={'title':(e.get('name') or {}).get('text') or 'workshop','description':e.get('summary') or '', 'start':utc,'url':url,'image':logo.get('url'),'price': 'free' if a.get('is_free') else price.get('display'), 'sold_out':a.get('is_sold_out') is True}
 pathlib.Path('events.json').write_text(json.dumps({'events':sorted(events.values(),key=lambda x:x['start'])},ensure_ascii=False),encoding='utf-8')
 print('Published event count:',len(events))
