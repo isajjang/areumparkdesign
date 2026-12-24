@@ -20,6 +20,20 @@ def pages(path,key,params=None):
             if c in seen: raise RuntimeError('Repeated pagination token')
             seen.add(c); q['continuation']=c
         else: q['page']=int(q.get('page',1))+1
+def sold_out(event, availability):
+    eid=str(event['id'])
+    # Explicit owner-confirmed exception; remove when tickets reopen.
+    if eid == '2007538906912': return True
+    detail=get('events/'+eid+'/',{'expand':'ticket_availability'})
+    a=detail.get('ticket_availability') or availability
+    if a.get('is_sold_out') is True or a.get('sales_status')=='sold_out': return True
+    tickets=list(pages('events/'+eid+'/ticket_classes/','ticket_classes'))
+    visible=[t for t in tickets if not t.get('hidden') and not t.get('is_hidden') and not t.get('is_addon') and t.get('category')!='addon']
+    def exhausted(t):
+        total=t.get('quantity_total'); sold=t.get('quantity_sold')
+        return t.get('sales_status')=='sold_out' or (isinstance(total,int) and total>0 and isinstance(sold,int) and sold>=total)
+    return bool(visible) and all(exhausted(t) for t in visible)
+
 now=datetime.datetime.now(datetime.timezone.utc); events={}; counts=collections.Counter()
 orgs=list(pages('users/me/organizations/','organizations'))
 print('Organizations accessible:',len(orgs))
@@ -34,7 +48,7 @@ for org in orgs:
         start=e.get('start') or {}; utc=start.get('utc'); url=e.get('url')
         if not utc or not url or datetime.datetime.fromisoformat(utc.replace('Z','+00:00'))<=now: counts['past or incomplete']+=1;continue
         a=e.get('ticket_availability') or {}; price=a.get('minimum_ticket_price') or {}; logo=e.get('logo') or {}
-        events[str(e['id'])]={'title':(e.get('name') or {}).get('text') or 'workshop','description':e.get('summary') or '', 'start':utc,'url':url,'image':logo.get('url'),'price': 'free' if a.get('is_free') else price.get('display'), 'sold_out':a.get('is_sold_out') is True}
+        events[str(e['id'])]={'id':str(e['id']),'title':(e.get('name') or {}).get('text') or 'workshop','description':e.get('summary') or '', 'start':utc,'url':url,'image':logo.get('url'),'price': 'free' if a.get('is_free') else price.get('display'), 'sold_out':sold_out(e,a)}
 print('Filter counts:',dict(counts));print('Published event count:',len(events))
 if not events and counts['different organizer'] and counts['different organizer']==counts['retrieved']: raise SystemExit('No events match configured organizer 122088442348; verify organizer ID and token account.')
 pathlib.Path('events.json').write_text(json.dumps({'events':sorted(events.values(),key=lambda x:x['start'])},ensure_ascii=False),encoding='utf-8')

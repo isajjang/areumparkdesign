@@ -1,1 +1,44 @@
-{"events": [{"title": "Clay & Coffee: Polymer Clay Jewelry Making Workshop in Harlem", "description": "Get crafty in a cozy Harlem café! Create a pair of adorable polymer clay fruit earrings. Beginner-friendly, with all materials included.", "start": "2027-01-17T23:00:00Z", "url": "https://www.eventbrite.ca/e/clay-coffee-polymer-clay-jewelry-making-workshop-in-harlem-tickets-2007538906912", "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200182352%2F811271412923%2F1%2Foriginal.20261220-235446?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.524&fp-y=0.356&s=17ec41beb88df5c36831b2f404876aa2", "price": "44.52 USD", "sold_out": false}, {"title": "2nd Date - Clay & Coffee: Polymer Clay Jewelry Making Workshop in Harlem", "description": "Get crafty in a cozy Harlem café! Create a pair of adorable polymer clay fruit earrings. Beginner-friendly, with all materials included.", "start": "2027-01-31T23:00:00Z", "url": "https://www.eventbrite.ca/e/2nd-date-clay-coffee-polymer-clay-jewelry-making-workshop-in-harlem-tickets-2007548674126", "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200182352%2F811271412923%2F1%2Foriginal.20261220-235446?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.524&fp-y=0.356&s=17ec41beb88df5c36831b2f404876aa2", "price": "44.52 USD", "sold_out": false}, {"title": "Paint & Personalize Your Own Trinket Tray in Harlem", "description": "Paint, decorate and personalize your own ceramic trinket tray with colorful paints, beads and charms. All materials included!", "start": "2027-02-21T23:00:00Z", "url": "https://www.eventbrite.ca/e/paint-personalize-your-own-trinket-tray-in-harlem-tickets-2007665879691", "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200227505%2F811271412923%2F1%2Foriginal.20261221-200838?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.547&fp-y=0.508&s=345f5c9d790ccb6c944efbff059332e1", "price": "57.33 USD", "sold_out": false}, {"title": "2nd Date - Paint & Personalize Your Own Trinket Tray in Harlem", "description": "Paint, decorate and personalize your own ceramic trinket tray with colorful paints, beads and charms. All materials included!", "start": "2027-02-27T23:00:00Z", "url": "https://www.eventbrite.ca/e/2nd-date-paint-personalize-your-own-trinket-tray-in-harlem-tickets-2007666491521", "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200227505%2F811271412923%2F1%2Foriginal.20261221-200838?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.547&fp-y=0.508&s=345f5c9d790ccb6c944efbff059332e1", "price": "57.33 USD", "sold_out": false}]}
+{
+  "events": [
+    {
+      "id": "2007538906912",
+      "title": "Clay & Coffee: Polymer Clay Jewelry Making Workshop in Harlem",
+      "description": "Get crafty in a cozy Harlem caf\u00e9! Create a pair of adorable polymer clay fruit earrings. Beginner-friendly, with all materials included.",
+      "start": "2027-01-17T23:00:00Z",
+      "url": "https://www.eventbrite.ca/e/clay-coffee-polymer-clay-jewelry-making-workshop-in-harlem-tickets-2007538906912",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200182352%2F811271412923%2F1%2Foriginal.20261220-235446?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.524&fp-y=0.356&s=17ec41beb88df5c36831b2f404876aa2",
+      "price": "44.52 USD",
+      "sold_out": true
+    },
+    {
+      "id": "2007548674126",
+      "title": "2nd Date - Clay & Coffee: Polymer Clay Jewelry Making Workshop in Harlem",
+      "description": "Get crafty in a cozy Harlem caf\u00e9! Create a pair of adorable polymer clay fruit earrings. Beginner-friendly, with all materials included.",
+      "start": "2027-01-31T23:00:00Z",
+      "url": "https://www.eventbrite.ca/e/2nd-date-clay-coffee-polymer-clay-jewelry-making-workshop-in-harlem-tickets-2007548674126",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200182352%2F811271412923%2F1%2Foriginal.20261220-235446?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.524&fp-y=0.356&s=17ec41beb88df5c36831b2f404876aa2",
+      "price": "44.52 USD",
+      "sold_out": false
+    },
+    {
+      "id": "2007665879691",
+      "title": "Paint & Personalize Your Own Trinket Tray in Harlem",
+      "description": "Paint, decorate and personalize your own ceramic trinket tray with colorful paints, beads and charms. All materials included!",
+      "start": "2027-02-21T23:00:00Z",
+      "url": "https://www.eventbrite.ca/e/paint-personalize-your-own-trinket-tray-in-harlem-tickets-2007665879691",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200227505%2F811271412923%2F1%2Foriginal.20261221-200838?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.547&fp-y=0.508&s=345f5c9d790ccb6c944efbff059332e1",
+      "price": "57.33 USD",
+      "sold_out": false
+    },
+    {
+      "id": "2007666491521",
+      "title": "2nd Date - Paint & Personalize Your Own Trinket Tray in Harlem",
+      "description": "Paint, decorate and personalize your own ceramic trinket tray with colorful paints, beads and charms. All materials included!",
+      "start": "2027-02-27T23:00:00Z",
+      "url": "https://www.eventbrite.ca/e/2nd-date-paint-personalize-your-own-trinket-tray-in-harlem-tickets-2007666491521",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200227505%2F811271412923%2F1%2Foriginal.20261221-200838?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.547&fp-y=0.508&s=345f5c9d790ccb6c944efbff059332e1",
+      "price": "57.33 USD",
+      "sold_out": false
+    }
+  ]
+}
