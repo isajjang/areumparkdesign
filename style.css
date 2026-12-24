@@ -33,3 +33,24 @@ body{font-family:"Trebuchet MS", "Segoe UI", system-ui, sans-serif;font-weight:4
 
 /* private workshops and community corner */
 .private-workshops{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(24px,4vw,40px);margin:0 0 44px;background:var(--green);border:1px solid #c4bdb2;border-radius:12px}.private-workshops h2,.community-heading h2{margin:0 0 12px}.private-workshops p:not(.eyebrow){max-width:620px;margin:0}.private-workshops .eyebrow{margin:0 0 10px}.private-workshops .button{flex-shrink:0;margin:0}.community-corner{padding:36px 0 24px;border-top:1px solid #d9d5cd}.community-heading{text-align:center;margin-bottom:26px}.community-heading p{margin:0 0 12px}.community-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;align-items:stretch}.community-card{border:1px solid #c4bdb2;border-radius:12px;overflow:hidden;min-width:0}.zine-card{background:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:0}.zine-flyer{display:block;padding:16px}.zine-flyer img{display:block;width:100%;height:auto;border-radius:4px}.community-copy,.market-card{padding:clamp(20px,3vw,32px)}.community-card h3{font-family:Palatino,"Palatino Linotype",Georgia,serif;font-size:clamp(25px,3vw,34px);line-height:1.15;margin:0 0 14px}.community-card p{margin:0 0 14px}.market-card{background:var(--pink);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.community-card .button{align-self:flex-start}.community-copy .button{display:inline-flex}@media(max-width:850px){.private-workshops{flex-direction:column;align-items:flex-start}.community-grid{grid-template-columns:1fr}}@media(max-width:480px){.zine-card{grid-template-columns:1fr}.zine-flyer{max-width:340px;margin:auto}.community-copy{padding-top:8px}.private-workshops .button{white-space:normal}}
+
+/* community layout: bounded poster, two balanced cards */
+.community-corner{margin:0 auto;padding:42px 0 36px;max-width:100%;min-width:0}
+.community-heading{margin:0 0 28px;text-align:center}
+.community-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.community-card{min-width:0;border:1px solid #c4bdb2;border-radius:12px;overflow:hidden}
+.zine-card{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1fr);gap:22px;align-items:center;padding:24px;background:var(--cream,#f4e7d5)}
+.zine-flyer{display:block;min-width:0;width:100%;max-width:240px;margin:0 auto;padding:0}
+.zine-flyer img{display:block;width:100%;max-width:100%;height:auto;max-height:310px;object-fit:contain;border-radius:5px}
+.community-copy{min-width:0;padding:0}
+.community-card h3{font:500 clamp(25px,2.6vw,34px)/1.15 Palatino,"Palatino Linotype",Georgia,serif;margin:0 0 14px;letter-spacing:-.5px}
+.community-card p{font-size:15px;margin:0 0 14px}
+.market-card{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:30px;background:var(--pink,#f5dbe0)}
+.community-card .button{margin-top:8px;align-self:flex-start}
+@media(max-width:950px){.community-grid{grid-template-columns:minmax(0,1fr)}.zine-card{grid-template-columns:minmax(0,240px) minmax(0,1fr)} }
+@media(max-width:560px){.zine-card{grid-template-columns:minmax(0,1fr);padding:20px;gap:20px}.market-card{padding:24px}.zine-flyer{max-width:210px}.zine-flyer img{max-height:275px}}
+
+/* private workshop panel */
+section.private-workshops{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(24px,4vw,40px);margin:0 0 44px;background:#dce6d7;border:1px solid #c4bdb2;border-radius:12px;box-sizing:border-box}
+.private-workshops h2{margin:0 0 12px}.private-workshops p:not(.eyebrow){max-width:620px;margin:0}.private-workshops .eyebrow{margin:0 0 10px}.private-workshops .button{flex-shrink:0;margin:0}
+@media(max-width:850px){section.private-workshops{flex-direction:column;align-items:flex-start}.private-workshops .button{white-space:normal;max-width:100%}}

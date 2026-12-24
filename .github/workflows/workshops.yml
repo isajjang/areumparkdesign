@@ -1,6 +1,9 @@
 name: Sync Eventbrite workshop data only
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/sync_events.py, .github/workflows/workshops.yml]
   schedule:
     - cron: '17 */6 * * *'
 permissions:
