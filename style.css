@@ -108,3 +108,19 @@ h1,h2,h3,h4,h5,h6,.community-card h3 {font-weight:600;}
 section.closing {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,60px);}
 section.closing > img.closing-portrait {display:block;width:100%;max-width:280px;height:auto;max-height:330px;object-fit:contain;justify-self:end;border-radius:18px 15px 19px 16px;}
 @media(max-width:650px){section.closing{grid-template-columns:minmax(0,1fr);gap:24px;}section.closing > img.closing-portrait{justify-self:start;max-width:240px;max-height:285px;}}
+
+/* featured products: compact two-tile gallery */
+.featured-products{border-top:1px solid #d9d5cd;padding:36px 0 44px;text-align:center;}
+.featured-products h2{margin:0 0 8px;}.featured-intro{margin:0 0 24px;}
+.featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:740px;margin:0 auto 24px;}
+.featured-card{min-width:0;overflow:hidden;border:2px solid #899476;border-radius:19px 24px 18px 25px / 23px 17px 25px 19px;background-color:var(--green);background-image:var(--grain),radial-gradient(ellipse at 13% 8%,#ffffff69,transparent 72%);text-align:left;}
+.featured-card.cafe-feature{background-color:var(--cream);border-color:#aa896b;}.featured-card.garden-feature{border-radius:25px 17px 23px 18px / 17px 24px 19px 23px;}
+.featured-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center;}.cafe-feature img{object-position:center 64%;}
+.featured-copy{padding:16px 18px 18px;}.featured-copy h3{font:600 clamp(19px,2.3vw,26px)/1.15 "Outfit","Segoe UI",sans-serif;margin:0 0 6px;}.featured-copy p{margin:0;font-size:15px;}
+@media(max-width:480px){.featured-grid{gap:10px;}.featured-copy{padding:12px 10px;}.featured-copy h3{font-size:18px;}.featured-copy p{font-size:13px;}}
+
+/* Three featured pieces, matching square photo frames. */
+.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px;}
+.featured-card.garden-party-feature{background-color:var(--pink);border-color:#ad7883;}
+.garden-party-feature img{object-position:center 42%;}
+@media(max-width:600px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.featured-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 10px)/2);justify-self:center;}}
