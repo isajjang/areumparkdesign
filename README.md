@@ -5,3 +5,5 @@ Keep GitHub Pages set to Deploy from a branch, main, / (root). The CNAME is areu
 After the normal Pages deployment, manually run Sync Eventbrite workshop data only and check that events.json is committed on main. No DNS or Pages setting changes are required.
 
 This package includes four real workshop cards in the HTML and a local events.json snapshot. The live renderer first tries the raw public GitHub feed, then the deployed local snapshot. January 17 is explicitly marked sold out based on the owner confirmation; remove the override in scripts/sync_events.py and workshops.js if seats reopen, and refresh the static snapshot/cards. Other events check event-level availability and ticket class inventory. No live API test was performed.
+
+Instagram: the homepage feed location is prepared. The profile link works immediately; the live feed requires the account-specific provider embed code, inserted at the INSTAGRAM FEED EMBED comment in index.html.
