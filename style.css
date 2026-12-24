@@ -154,3 +154,19 @@ section.closing > img.closing-portrait {display:block;width:100%;max-width:280px
 
 /* Compact Instagram section, ready for a connected feed. */
 .instagram-section{margin:24px 0 28px;padding:22px 0;border-top:1px solid #d8cfc3;border-bottom:1px solid #d8cfc3;min-width:0}.instagram-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.instagram-heading h2{font-family:Outfit,sans-serif;font-size:clamp(23px,3vw,34px);font-weight:600;margin:0 0 4px;line-height:1.15}.instagram-heading p{margin:0;font-size:15px}.instagram-heading .button{margin:0;flex-shrink:0}.instagram-section iframe{max-width:100%}@media(max-width:600px){.instagram-section{margin:12px 0 20px;padding:14px 0}.instagram-heading{gap:10px}.instagram-heading p{font-size:13px}.instagram-heading .button{padding:8px 12px;font-size:13px}}
+
+/* Compact horizontal interior gallery, uncropped original photographs. */
+.interior-project .interior-gallery{padding:0;min-width:0;max-width:100%;}
+.interior-gallery .interior-gallery-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 0 12px;flex-wrap:wrap;}
+.interior-gallery-toolbar p{font-size:14px;margin:0;color:#645e55;}
+.interior-gallery .interior-controls{display:flex;align-items:center;gap:10px;padding:0;}
+.interior-controls button{border:1px solid #aa896b;border-radius:12px 9px 11px 10px;background:var(--paper);color:#292724;width:40px;height:40px;font:600 22px/1 Outfit,sans-serif;cursor:pointer;}
+.interior-controls button:disabled{opacity:.35;cursor:default;}
+.interior-count{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.interior-gallery .interior-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#aa896b transparent;padding:0 0 12px;}
+.interior-project .interior-slide{flex:0 0 min(78%,420px);scroll-snap-align:start;margin:0;min-width:0;}
+.interior-project .interior-slide a{display:flex;align-items:center;justify-content:center;background:#ede7dc;border-radius:12px;overflow:hidden;height:clamp(230px,30vw,350px);}
+.interior-project .interior-slide img{width:100%;height:100%;object-fit:contain;border-radius:0;}
+.interior-slide figcaption{font-size:13px;line-height:1.4;padding:8px 2px 0;color:#514b42;}
+@media(max-width:550px){.interior-project .interior-slide{flex-basis:88%;}.interior-project .interior-slide a{height:260px;}.interior-gallery .interior-track{gap:10px;}.interior-gallery-toolbar p{font-size:12px;}}
+@media(prefers-reduced-motion:reduce){.interior-gallery .interior-track{scroll-behavior:auto;}}
