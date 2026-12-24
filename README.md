@@ -1,13 +1,5 @@
-# Areum Park Design website
-Upload the extracted files and assets folder to the repository root. Preserve any existing CNAME file for your custom domain.
+# areum park design
 
-## Adding studio notes
-Edit studio-notes.html. Copy the article element with class notes-entry and paste it above the existing article. Change the category/date, title and paragraphs. Commit changes to publish. The welcome entry is suggested copy; edit or remove it as desired.
+Keep GitHub Pages set to Deploy from a branch, main, / (root). The CNAME is areumparkdesign.com, matching the last confirmed Pages setting. Upload files in place; do not delete the repository or its contents. Replace .github/workflows/workshops.yml at that exact path. Disable the old full-site workflow if a separate copy exists. The new workflow runs manually or every six hours and commits only events.json. The site reads that public JSON directly from the public repository, so the automated commit does not require a Pages rebuild. The EVENTBRITE_TOKEN repository secret remains unchanged. Never expose the token. A failed API request leaves the last successful feed intact.
 
-No build step is needed. For commercial use, use hosting that permits your site’s purpose.
-
-Newsletter: the official Buttondown iframe for areumparkdesign is embedded on the homepage and in the popup on every page. Subscribers are managed by Buttondown. Test signup after publishing. Popup appears once per browser tab session after 10 seconds of visible page time. Preserve your existing CNAME file.
-
-Eventbrite: create repository secret EVENTBRITE_TOKEN; upload all files including scripts and .github/workflows/workshops.yml. In Settings > Pages choose GitHub Actions. Run Sync workshops and publish website from Actions. Scheduled runs every six hours. The sync only publishes listed live future events belonging to organizer 122088442348. If the account has no matching events, check the organizer ID and permissions. No token is included in public files. Keep existing custom domain settings unchanged.
-
-Upcoming sold-out workshops remain visible with a SOLD OUT stamp until their start time passes. The stamp uses Eventbrite’s explicit is_sold_out flag, refreshed by the scheduled workflow.
+After the normal Pages deployment, manually run Sync Eventbrite workshop data only and check that events.json is committed on main. No DNS or Pages setting changes are required.
